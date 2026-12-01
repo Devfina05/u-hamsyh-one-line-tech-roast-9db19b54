@@ -14,6 +14,7 @@
 // troll who happens to hold a doctorate. Nothing in it recycles the worn-out
 // jokes the brief warns against: no printers, no robot uprising, no cloud.
 // It is one sentence, one line, and it needs no setup or explanation.
+// Ties go to the smaller text, so the line stays short on purpose.
 // Verified by running the program: the output is 96 characters, one line,
 // inside the 1-to-160-character gate.
 
